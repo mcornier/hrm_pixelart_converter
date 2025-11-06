@@ -205,3 +205,19 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Project-specific
+# Model checkpoints and training artifacts
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Training logs and outputs
+runs/
+logs/
+outputs/
+
+# Dataset directories
+data/
+datasets/
